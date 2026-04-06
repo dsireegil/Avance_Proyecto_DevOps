@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <section class="hero">
+        <div id="hero-content">
+            <h1>Bienvenido a mi Recetario</h1>
+            <p>Descubre deliciosas recetas para cada ocasión.</p>
+        </div>
+    </section>
+
+    <h1>Recetario</h1>
+    <ul>
+        <li><a href="recetas/receta1.html">Desayunos</a></li>
+        <li><a href="recetas/receta2.html">Comidas</a></li>
+        <li><a href="recetas/receta3.html">Cenas</a></li>
+        <li><a href="recetas/receta4.html">Postres</a></li>
+    </ul>
+
+    </section>
+    
+    <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form action="envio.php" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+    <footer>
+    <p>&copy; 2026 Recetario Chicas. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
